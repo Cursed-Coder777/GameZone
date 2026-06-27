@@ -17,7 +17,9 @@ export default function RootLayout({
       <head>
         <link rel="stylesheet" href="https://use.typekit.net/eay5gla.css" />
       </head>
-      <body className="min-h-full">{children}</body>
+      <body className="min-h-full antialiased overflow-x-hidden w-screen">
+        {children}
+      </body>
     </html>
   );
 }

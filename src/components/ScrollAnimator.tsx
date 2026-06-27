@@ -201,7 +201,9 @@ export default function ScrollAnimator({
 
   return (
     <>
-      <div className={`loader${loading ? "" : " loader--hidden"}`}>
+      <div
+        className={`fixed inset-0 z-[1000] flex items-center justify-center bg-[var(--color-bg)] pointer-events-none transition-opacity duration-500${loading ? "" : " opacity-0"}`}
+      >
         <div className="loader__dot" />
       </div>
       {children}

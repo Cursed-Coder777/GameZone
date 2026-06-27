@@ -1,6 +1,5 @@
 interface ContentImage {
   src: string;
-  hiddenSrc?: string;
 }
 
 interface ContentSectionProps {
@@ -23,21 +22,35 @@ export default function ContentSection({
   textClass = "",
   textLarge = false,
 }: ContentSectionProps) {
+  const isCenter = textClass.includes("content__text--center");
+  const isLeft = textClass.includes("content__text--left");
+
+  const twModifiers = isCenter
+    ? "text-center self-stretch justify-between"
+    : isLeft
+      ? "justify-self-start p-12 self-center"
+      : "";
+
   return (
-    <div id={id} className="content">
+    <div
+      id={id}
+      className="content grid place-items-center leading-[1.2] gap-4 flex-none"
+    >
       <div className="content__img-wrap">
-        <div className={`content__img ${imgClass}`}>
+        <div
+          className={`content__img ${imgClass} relative overflow-hidden grid place-items-center`}
+        >
           {images.map((img, i) => (
             <div
               key={i}
-              className={`content__img-inner${i > 0 ? " content__img-inner--hidden" : ""}`}
+              className={`content__img-inner ${i > 0 ? "content__img-inner--hidden" : ""}`}
               style={{ backgroundImage: `url(${img.src})` }}
             />
           ))}
         </div>
       </div>
       <p
-        className={`content__text ${textClass} ${textLarge ? "content__text--large" : ""}`}
+        className={`content__text ${textClass} ${textLarge ? "content__text--large" : ""} flex flex-col gap-0 ${twModifiers}`}
       >
         {text.lines.map((line, i) =>
           line.splitting ? (
@@ -49,7 +62,9 @@ export default function ContentSection({
           )
         )}
         {text.tiny && (
-          <span className="content__text-tiny">{text.tiny}</span>
+          <span className="content__text-tiny normal-case text-2xl font-light max-w-[400px] leading-[1.2] mt-[10vh]">
+            {text.tiny}
+          </span>
         )}
       </p>
     </div>

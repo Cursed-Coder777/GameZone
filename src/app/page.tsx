@@ -1,7 +1,7 @@
 import Frame from "@/components/Frame";
 import Intro from "@/components/Intro";
 import ContentSection from "@/components/ContentSection";
-import CardSection from "@/components/CardSection";
+import Footer from "@/components/Footer";
 import PageShell from "@/components/PageShell";
 
 export default function Home() {
@@ -10,7 +10,10 @@ export default function Home() {
       <main>
         <Frame />
         <Intro />
-        <div className="content-wrap">
+        <div className="grid gap-[40vh] mb-[40vh]">
+          <span className="intro__info text-center justify-self-center max-w-[20ch] opacity-60 mb-16 pb-4 leading-[1.2] relative self-start">
+            Scroll moderately for a better animation experience.
+          </span>
           <ContentSection
             id="item-1"
             imgClass="content__img--1"
@@ -50,7 +53,7 @@ export default function Home() {
             ]}
             text={{
               lines: [
-                { text: "You make me dream" },
+                { text: "You make me dream " },
                 { text: "Your dreams" },
               ],
               tiny: "Do you ever dream of a dream so real it makes you question reality? What is reality? Do you question it? Turn off the light switch. Does it turn off? Question right now: is it a dream? You always wake up once you realize it's a dream. So, don't wake up. Realize it's a dream. That's how you enter the real world.",
@@ -102,17 +105,7 @@ export default function Home() {
             textClass="content__text--center"
           />
         </div>
-        <CardSection />
-        <p className="credits">
-          Made by{" "}
-          <a
-            href="https://twitter.com/codrops"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            @codrops
-          </a>
-        </p>
+        <Footer />
       </main>
     </PageShell>
   );
