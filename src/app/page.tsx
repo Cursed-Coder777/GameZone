@@ -1,17 +1,14 @@
-import Frame from "@/components/Frame";
 import Intro from "@/components/Intro";
 import ContentSection from "@/components/ContentSection";
-import Footer from "@/components/Footer";
 import PageShell from "@/components/PageShell";
 
 export default function Home() {
   return (
     <PageShell>
       <main>
-        <Frame />
         <Intro />
         <div className="grid gap-[40vh] mb-[40vh]">
-          <span className="intro__info text-center justify-self-center max-w-[20ch] opacity-60 mb-16 pb-4 leading-[1.2] relative self-start">
+          <span className="intro__info text-center justify-self-center max-w-[20ch] opacity-60 mt-32 mb-16 pb-4 leading-[1.2] relative self-start">
             Scroll moderately for a better animation experience.
           </span>
           <ContentSection
@@ -105,7 +102,6 @@ export default function Home() {
             textClass="content__text--center"
           />
         </div>
-        <Footer />
       </main>
     </PageShell>
   );

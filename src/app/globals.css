@@ -20,12 +20,33 @@
 
 :root {
   font-size: 14px;
-  --color-text: #fff;
-  --color-bg: #0b0826;
-  --color-bg-alt: hsl(222.55deg 100% 49.22%);
-  --color-link: #fff;
-  --color-link-hover: #fff;
-  --color-title: #fff;
+
+  /* XTYNCT design system */
+  --color-base: #0a0d1a;
+  --color-surface: #0f1535;
+  --color-border: #1a2050;
+  --color-indigo: #111c6e;
+  --color-primary: #5234c9;
+  --color-accent: #c44fc4;
+  --color-muted: #6a7aaa;
+  --color-text: #e8e0ff;
+  --color-white: #ffffff;
+
+  --color-success: #4ade80;
+  --color-success-bg: #0f2a0f;
+  --color-warning: #fb923c;
+  --color-warning-bg: #2a1505;
+  --color-danger: #f87171;
+  --color-danger-bg: #2a0808;
+  --color-legendary: #a78bfa;
+  --color-legendary-bg: #1a1040;
+
+  /* legacy — kept for compat, migrate to XTYNCT tokens */
+  --color-bg: var(--color-base);
+  --color-bg-alt: var(--color-primary);
+  --color-link: var(--color-text);
+  --color-link-hover: var(--color-white);
+  --color-title: var(--color-white);
 }
 
 html,
