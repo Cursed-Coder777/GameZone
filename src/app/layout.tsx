@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "On-Scroll Shape Morph | Codrops",
+  title: "GameZone",
   description: "Demo of a morphing shape animation on scroll.",
   icons: { icon: "/favicon.ico" },
 };
